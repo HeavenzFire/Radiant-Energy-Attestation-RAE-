@@ -1,0 +1,5 @@
+{
+  "name": "Radiant Energy Attestation (RAE) Simulator",
+  "description": "A web-based simulation of the Radiant Energy Attestation (RAE) formula, generating a unique energetic signature from physiologically accurate Heart Rate Variability (HRV) data. Visualize the process and explore the resulting bio-resonant identifier.",
+  "requestFramePermissions": []
+}
